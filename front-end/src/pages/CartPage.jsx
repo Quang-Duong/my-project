@@ -13,7 +13,7 @@ const CartPage = () => {
         <>
             <Banner title="Giỏ hàng" />
             <div className="container py-10">
-                <Link to="/products" className="underline underline-offset-4 hover:text-red-500 transition">
+                <Link to="/products" className="underline underline-offset-4 hover:text-indigo-500 transition">
                     Tiếp tục mua sắm
                 </Link>
                 {cart.message && <p role="status" className="mt-4 text-gray-600">{cart.message}</p>}
@@ -34,7 +34,7 @@ const CartPage = () => {
                                     busy={locked} mutate={cart.mutate} />
                             ))}
                         </div>
-                        <section className="mt-8 pt-4 border-t-2 border-black">
+                        <section className="mt-8 pt-4 border-t-2 border-indigo-500">
                             <h2 className="text-gray-500">Tóm tắt giỏ hàng</h2>
                             <p className="text-3xl font-semibold mt-1">Tạm tính {priceText(data.subtotal)}</p>
                             <p className="mt-2 text-gray-500">
@@ -42,7 +42,7 @@ const CartPage = () => {
                             </p>
                             {!locked && data.can_checkout
                                 ? <Link to="/checkout"
-                                    className="inline-block mt-4 px-10 py-3 bg-black text-white hover:bg-red-500 transition">
+                                    className="inline-block mt-4 px-10 py-3 bg-indigo-500 text-white hover:bg-indigo-600 transition">
                                     Chuyển Checkout
                                 </Link>
                                 : <p className="mt-4">

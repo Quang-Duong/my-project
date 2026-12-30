@@ -87,7 +87,7 @@ const ProductForm = ({ data, id }) => {
                             <div key={`${index}:${url}`} className="relative aspect-square bg-gray-100">
                                 <SafeImage value={url} alt={`Ảnh ${index + 1}`} className="w-full h-full object-contain" />
                                 {index === 0 && (
-                                    <span className="absolute top-1 left-1 bg-black text-white text-xs px-2 py-0.5">Đại diện</span>
+                                    <span className="absolute top-1 left-1 bg-indigo-500 text-white text-xs px-2 py-0.5">Đại diện</span>
                                 )}
                             </div>
                         ))}

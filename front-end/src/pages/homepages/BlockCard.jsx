@@ -12,14 +12,14 @@ const BlockCard = () => {
                 </Link>
                 <div>
                     <div className="flex justify-between mb-3">
-                        <span>Bởi: <span className="text-red-500">monamedia</span></span>
+                        <span>Bởi: <span className="text-indigo-500">monamedia</span></span>
                         <span className="text-gray-400">08/02/2026</span>
                     </div>
                     <div className="mb-3">
-                        <Link to="/news" className="inline-block text-lg hover:text-red-500 transition duration-500 ease-in-out">Perfect found a work computer setup That’s practically perf</Link>
+                        <Link to="/news" className="inline-block text-lg hover:text-indigo-500 transition duration-500 ease-in-out">Perfect found a work computer setup That’s practically perf</Link>
                     </div>
                     <div>
-                        <Link to="/news" className="hover:text-red-500 transition duration-500">Xem thêm
+                        <Link to="/news" className="hover:text-indigo-500 transition duration-500">Xem thêm
                             <FontAwesomeIcon icon={faArrowRight} />
                         </Link>
                     </div>

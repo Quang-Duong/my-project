@@ -50,7 +50,7 @@ const ImageUpload = ({ append, disabled, setUploading }) => {
             <label className="block text-sm text-gray-500">Tải một ảnh JPEG, PNG hoặc WebP (tối đa 5 MB)
                 <input type="file" accept="image/jpeg,image/png,image/webp"
                     disabled={disabled || busy} onChange={choose}
-                    className="block mt-1 w-full text-base file:mr-4 file:h-10 file:px-4 file:border-0 file:bg-black file:text-white hover:file:bg-red-500 file:cursor-pointer" />
+                    className="block mt-1 w-full text-base file:mr-4 file:h-10 file:px-4 file:border-0 file:bg-indigo-500 file:text-white hover:file:bg-indigo-600 file:cursor-pointer" />
             </label>
             {busy && <p role="status" className="mt-2 text-gray-500">Đang tải ảnh…</p>}
             {message && <p role="alert" className="mt-2 text-red-600">{message}</p>}

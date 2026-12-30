@@ -120,11 +120,11 @@ const ProductDetail = ({ id }) => {
         }
     };
 
-    const focus = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-500";
-    const arrow = `absolute top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white border border-gray-300 hover:bg-black hover:text-white transition cursor-pointer ${focus}`;
+    const focus = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500";
+    const arrow = `absolute top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white border border-gray-300 hover:bg-indigo-500 hover:text-white transition cursor-pointer ${focus}`;
     const tab = (name) => `px-1 pb-3 -mb-px border-b-2 cursor-pointer transition ${focus} ${activeTab === name
-        ? "border-black font-semibold text-black"
-        : "border-transparent text-gray-500 hover:text-black"}`;
+        ? "border-indigo-500 font-semibold text-gray-800"
+        : "border-transparent text-gray-500 hover:text-indigo-500"}`;
 
     return (
         <>
@@ -153,7 +153,7 @@ const ProductDetail = ({ id }) => {
                                 </>
                             )}
                             {discount > 0 && (
-                                <span className="absolute top-3 left-3 bg-black text-white py-1 px-3 text-sm">
+                                <span className="absolute top-3 left-3 bg-indigo-500 text-white py-1 px-3 text-sm">
                                     -{discount}%
                                 </span>
                             )}
@@ -167,7 +167,7 @@ const ProductDetail = ({ id }) => {
                                         aria-current={activeImage === img}
                                         onClick={() => setActiveIndex(index)}
                                         className={`shrink-0 w-20 h-20 p-1 border bg-gray-100 cursor-pointer ${focus}
-                                            ${activeImage === img ? "border-black" : "border-transparent hover:border-gray-400"}`}>
+                                            ${activeImage === img ? "border-indigo-500" : "border-transparent hover:border-gray-400"}`}>
                                         <SafeImage value={img.image_url}
                                             className="w-full h-full object-contain" />
                                     </button>
@@ -183,7 +183,7 @@ const ProductDetail = ({ id }) => {
                         </h1>
 
                         <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1 mt-5 tabular-nums">
-                            <span className="text-3xl text-red-500">{formatPrice(data.price)}</span>
+                            <span className="text-3xl text-indigo-500">{formatPrice(data.price)}</span>
                             {discount > 0 && (
                                 <span className="text-lg text-gray-400 line-through">
                                     {formatPrice(data.original_price)}
@@ -196,7 +196,7 @@ const ProductDetail = ({ id }) => {
                                 <div key={label}
                                     className="grid grid-cols-[8rem_1fr] gap-4 py-3 border-b border-gray-300">
                                     <dt className="text-gray-500">{label}</dt>
-                                    <dd className={`font-medium wrap-anywhere ${label === "Tình trạng" && (soldOut || stockText.startsWith("Chỉ còn")) ? "text-red-500" : ""}`}>
+                                    <dd className={`font-medium wrap-anywhere ${label === "Tình trạng" && (soldOut || stockText.startsWith("Chỉ còn")) ? "text-red-600" : ""}`}>
                                         {value}
                                     </dd>
                                 </div>
@@ -225,7 +225,7 @@ const ProductDetail = ({ id }) => {
 
                             <button type="button" onClick={addItem}
                                 disabled={adding || soldOut}
-                                className={`flex-1 min-w-48 h-14 px-8 bg-black text-white font-semibold hover:bg-red-500 transition cursor-pointer disabled:opacity-50 disabled:hover:bg-black disabled:cursor-not-allowed ${focus}`}>
+                                className={`flex-1 min-w-48 h-14 px-8 bg-indigo-500 text-white font-semibold hover:bg-indigo-600 transition cursor-pointer disabled:opacity-50 disabled:hover:bg-indigo-500 disabled:cursor-not-allowed ${focus}`}>
                                 {soldOut ? "Hết hàng" : adding ? "Đang thêm…" : "Thêm vào giỏ hàng"}
                             </button>
                         </div>
@@ -235,13 +235,13 @@ const ProductDetail = ({ id }) => {
                                 className={`mt-4 ${notice.type === "error" ? "text-red-600" : "text-green-700"}`}>
                                 {notice.text}{" "}
                                 {notice.type === "ok" && (
-                                    <Link to="/cart" className="underline underline-offset-4 hover:text-red-500">
+                                    <Link to="/cart" className="underline underline-offset-4 hover:text-indigo-500">
                                         Xem giỏ hàng
                                     </Link>
                                 )}
                                 {notice.type === "error" && !user && (
                                     <Link to="/login" state={{ returnTo: `/products/${data.id}` }}
-                                        className="underline underline-offset-4 hover:text-red-500">
+                                        className="underline underline-offset-4 hover:text-indigo-500">
                                         Đăng nhập
                                     </Link>
                                 )}
@@ -253,7 +253,7 @@ const ProductDetail = ({ id }) => {
                             {[[faFacebookF, "Facebook"], [faTwitter, "Twitter"],
                             [faLinkedinIn, "LinkedIn"], [faPinterestP, "Pinterest"]].map(([icon, name]) => (
                                 <button key={name} type="button" aria-label={`Chia sẻ lên ${name}`}
-                                    className={`hover:text-red-500 transition cursor-pointer ${focus}`}>
+                                    className={`hover:text-indigo-500 transition cursor-pointer ${focus}`}>
                                     <FontAwesomeIcon icon={icon} />
                                 </button>
                             ))}

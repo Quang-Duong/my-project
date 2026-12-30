@@ -10,8 +10,6 @@ import useAccountRequest from "../../hooks/useAccountRequest";
 
 const tabs = ["overview", "products", "categories", "orders", "reviews"];
 
-const headerClass = "[&.p-highlight_a]:border-black [&.p-highlight_a]:font-semibold [&.p-highlight_a]:text-black";
-const headerLink = "block pb-3 -mb-px border-b-2 border-transparent text-gray-500 hover:text-black no-underline cursor-pointer focus-visible:outline-2 focus-visible:outline-red-500";
 
 const ManagerPage = ({ initial = "overview" }) => {
     const { data, loading, error, retry } = useAccountRequest("catalog");
@@ -20,35 +18,27 @@ const ManagerPage = ({ initial = "overview" }) => {
 
     if (data && data !== catalog) setCatalog(data);
 
-    const shared = { catalog, loading, error, retry };
-    const tabPt = { headerAction: { className: headerLink } };
-
+    const shared = { catalog, loading, error, retry };
     return (
         <>
             <Banner title="Quản lý" />
             <div className="container py-10">
                 <TabView activeIndex={active} onTabChange={(event) => setActive(event.index)}
                     renderActiveOnly={false}
-                    panelContainerClassName="pt-8 [&>.p-hidden]:hidden"
-                    pt={{
-                        nav: { className: "flex flex-wrap gap-x-8 gap-y-2 m-0 p-0 list-none border-b border-gray-300" },
-                        inkbar: { className: "hidden" }
-                    }}>
-                    <TabPanel header="Tổng quan" headerClassName={headerClass} pt={tabPt}>
+                    panelContainerClassName="[&>.p-hidden]:hidden">
+                    <TabPanel header="Tổng quan">
                         <OverviewPanel {...shared} goTo={(name) => setActive(tabs.indexOf(name))} />
                     </TabPanel>
-                    <TabPanel header={`Sản phẩm${catalog ? ` (${catalog.products.length})` : ""}`}
-                        headerClassName={headerClass} pt={tabPt}>
+                    <TabPanel header={`Sản phẩm${catalog ? ` (${catalog.products.length})` : ""}`}>
                         <ProductsPanel {...shared} />
                     </TabPanel>
-                    <TabPanel header={`Danh mục${catalog ? ` (${catalog.categories.length})` : ""}`}
-                        headerClassName={headerClass} pt={tabPt}>
+                    <TabPanel header={`Danh mục${catalog ? ` (${catalog.categories.length})` : ""}`}>
                         <CategoriesPanel {...shared} />
                     </TabPanel>
-                    <TabPanel header="Đơn hàng" headerClassName={headerClass} pt={tabPt}>
+                    <TabPanel header="Đơn hàng">
                         <OrdersPanel />
                     </TabPanel>
-                    <TabPanel header="Đánh giá" headerClassName={headerClass} pt={tabPt}>
+                    <TabPanel header="Đánh giá">
                         <ReviewsPanel />
                     </TabPanel>
                 </TabView>

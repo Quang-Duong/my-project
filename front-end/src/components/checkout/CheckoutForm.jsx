@@ -65,12 +65,12 @@ const CheckoutForm = ({ cart, options }) => {
                                             className="h-4.5 w-4.5 cursor-pointer
                                             appearance-none rounded-full border-2
                                             border-[#bdbdbd] bg-white
-                                            checked:border-red-500
+                                            checked:border-indigo-500
                                             checked:after:block
                                             checked:after:h-2
                                             checked:after:w-2
                                             checked:after:rounded-full
-                                            checked:after:bg-red-500
+                                            checked:after:bg-indigo-500
                                             checked:after:content-['']
                                             checked:after:mx-auto
                                             checked:after:mt-0.75"
@@ -114,8 +114,8 @@ const CheckoutForm = ({ cart, options }) => {
                                 outline-none
                                 transition-all duration-200
                                 hover:border-gray-400
-                                focus:border-blue-500
-                                focus:ring-2 focus:ring-blue-100
+                                focus:border-indigo-500
+                                focus:ring-2 focus:ring-indigo-100
                                 cursor-pointer
                             "
                             required
@@ -138,7 +138,7 @@ const CheckoutForm = ({ cart, options }) => {
                             value={paymentMethod}
                             required
                             onChange={(event) => setPaymentMethod(event.target.value)}
-                            className="w-full rounded-lg border border-gray-300 bg-white px-3 py-2.5 text-sm focus:border-red-500 focus:outline-none"
+                            className="w-full rounded-lg border border-gray-300 bg-white px-3 py-2.5 text-sm focus:border-indigo-500 focus:outline-none"
                         >
                             <option value="">Chọn phương thức</option>
                             {payments.map((item) => (

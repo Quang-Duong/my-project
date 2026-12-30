@@ -7,15 +7,11 @@ import UserModal from "../components/admin/UserModal";
 import CreateManagerModal from "../components/admin/createManagerModal";
 
 const tabs = ["overview", "users"];
-const headerClass = "[&.p-highlight_a]:border-black [&.p-highlight_a]:font-semibold [&.p-highlight_a]:text-black";
-const headerLink = "block pb-3 -mb-px border-b-2 border-transparent text-gray-500 hover:text-black no-underline cursor-pointer focus-visible:outline-2 focus-visible:outline-red-500";
 
 const AdminPage = ({ initial = "overview" }) => {
     const [active, setActive] = useState(Math.max(0, tabs.indexOf(initial)));
     const [modal, setModal] = useState(null);
-    const [version, setVersion] = useState(0);
-    const tabPt = { headerAction: { className: headerLink } };
-    const reload = () => setVersion((value) => value + 1);
+    const [version, setVersion] = useState(0);    const reload = () => setVersion((value) => value + 1);
 
     return (
         <>
@@ -23,16 +19,12 @@ const AdminPage = ({ initial = "overview" }) => {
             <div className="container py-10">
                 <TabView activeIndex={active} onTabChange={(event) => setActive(event.index)}
                     renderActiveOnly={false}
-                    panelContainerClassName="pt-8 [&>.p-hidden]:hidden"
-                    pt={{
-                        nav: { className: "flex flex-wrap gap-x-8 gap-y-2 m-0 p-0 list-none border-b border-gray-300" },
-                        inkbar: { className: "hidden" }
-                    }}>
-                    <TabPanel header="Tổng quan" headerClassName={headerClass} pt={tabPt}>
+                    panelContainerClassName="[&>.p-hidden]:hidden">
+                    <TabPanel header="Tổng quan">
                         <AdminOverview goTo={(name) => setActive(tabs.indexOf(name))}
                             onCreate={() => setModal({ type: "create" })} />
                     </TabPanel>
-                    <TabPanel header="Người dùng" headerClassName={headerClass} pt={tabPt}>
+                    <TabPanel header="Người dùng">
                         <UsersPanel key={version}
                             onOpen={(id) => setModal({ type: "user", id })}
                             onCreate={() => setModal({ type: "create" })} />

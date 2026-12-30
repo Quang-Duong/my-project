@@ -27,7 +27,7 @@ const Users = ({ filters, page, go, onOpen }) => {
                     <p className="mt-6 text-gray-500">
                         Trang {page} có {shown.items.length} tài khoản phù hợp.
                         <button type="button" onClick={retry} disabled={loading}
-                            className="ml-4 underline underline-offset-4 hover:text-red-500 cursor-pointer disabled:opacity-50">
+                            className="ml-4 underline underline-offset-4 hover:text-indigo-500 cursor-pointer disabled:opacity-50">
                             Tải lại danh sách
                         </button>
                     </p>
@@ -37,7 +37,7 @@ const Users = ({ filters, page, go, onOpen }) => {
                         <div className="overflow-x-auto mt-4">
                             <table className="w-full min-w-[44rem] text-left border-collapse">
                                 <thead>
-                                    <tr className="border-b-2 border-black text-sm">
+                                    <tr className="border-b-2 border-indigo-500 text-sm">
                                         <th className="py-3 pr-3">Tài khoản</th>
                                         <th className="py-3 px-3">Liên hệ</th>
                                         <th className="py-3 px-3">Vai trò</th>

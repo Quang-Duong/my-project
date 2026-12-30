@@ -2,7 +2,7 @@ import { useState } from "react";
 import { createReview } from "../../services/orderService";
 import useAccountAction from "../../hooks/useAccountAction";
 
-const field = "w-full rounded-lg border border-gray-300 px-3 py-2.5 text-sm focus:border-red-500 focus:outline-none";
+const field = "w-full rounded-lg border border-gray-300 px-3 py-2.5 text-sm focus:border-indigo-500 focus:outline-none";
 
 const PurchaseReview = ({ item }) => {
     const action = useAccountAction();
@@ -29,7 +29,7 @@ const PurchaseReview = ({ item }) => {
 
     return (
         <details className="mt-3">
-            <summary className="cursor-pointer text-sm font-medium underline underline-offset-4 hover:text-red-500">
+            <summary className="cursor-pointer text-sm font-medium underline underline-offset-4 hover:text-indigo-500">
                 Đánh giá {item.product_name}
             </summary>
             <form onSubmit={submit} className="mt-3">
@@ -47,7 +47,7 @@ const PurchaseReview = ({ item }) => {
                     </label>
                     <div>
                         <button type="submit"
-                            className="rounded-lg bg-black px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-red-500 disabled:opacity-50">
+                            className="rounded-lg bg-indigo-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-indigo-600 disabled:opacity-50">
                             {action.busy ? "Đang gửi…" : "Gửi đánh giá"}
                         </button>
                     </div>

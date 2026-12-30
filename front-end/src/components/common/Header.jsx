@@ -131,20 +131,20 @@ const Header = () => {
                             {
                                 mainMenu.map(item => (
                                     <li key={item.label}>
-                                        <Link to={item.to} onClick={() => setMenuMobile(false)} className="py-5 inline-block hover:text-red-500 transition duration-500 ease-in-out w-full">{item.label}</Link>
+                                        <Link to={item.to} onClick={() => setMenuMobile(false)} className="py-5 inline-block hover:text-indigo-500 transition duration-500 ease-in-out w-full">{item.label}</Link>
                                     </li>
                                 ))
                             }
                             {
                                 accountMenu.map(item => (
                                     <li key={item.label} className="xl:hidden">
-                                        <Link to={item.to} onClick={() => setMenuMobile(false)} className="py-5 inline-block hover:text-red-500 transition duration-500 ease-in-out w-full">{item.label}</Link>
+                                        <Link to={item.to} onClick={() => setMenuMobile(false)} className="py-5 inline-block hover:text-indigo-500 transition duration-500 ease-in-out w-full">{item.label}</Link>
                                     </li>
                                 ))
                             }
                             {user && (
                                 <li className="xl:hidden">
-                                    <button type="button" onClick={handleSignOut} className="py-5 text-left hover:text-red-500 transition duration-500 ease-in-out w-full">Đăng xuất</button>
+                                    <button type="button" onClick={handleSignOut} className="py-5 text-left hover:text-indigo-500 transition duration-500 ease-in-out w-full">Đăng xuất</button>
                                 </li>
                             )}
 
@@ -153,12 +153,12 @@ const Header = () => {
                         <div className="flex items-center xs:order-1 xl:order-2">
                             <SearchBox onNavigate={() => setMenuMobile(false)} />
                             <div className="mr-5 xl:flex xl:items-center xs:hidden">
-                                <Link to={user ? "/profile" : "/login"} title={user ? user.full_name : "Đăng nhập"} className="hover:text-red-500 transition">
+                                <Link to={user ? "/profile" : "/login"} title={user ? user.full_name : "Đăng nhập"} className="hover:text-indigo-500 transition">
                                     <FontAwesomeIcon icon={faUser} />
                                     <span className="ml-2 text-sm">{user ? user.full_name : "Đăng nhập"}</span>
                                 </Link>
                                 {user && (
-                                    <button type="button" onClick={handleSignOut} className="ml-4 text-sm hover:text-red-500 transition cursor-pointer">
+                                    <button type="button" onClick={handleSignOut} className="ml-4 text-sm hover:text-indigo-500 transition cursor-pointer">
                                         Đăng xuất
                                     </button>
                                 )}
@@ -166,13 +166,13 @@ const Header = () => {
                             <div className="mr-5 xl:block xs:hidden">
                                 <Link to="#" className="relative">
                                     <FontAwesomeIcon icon={faHeart} />
-                                    <span className="absolute text-center text-white text-[10px] bg-black rounded-full h-[14px] w-[14px]  top-[-0.5rem] left-[50%]">0</span>
+                                    <span className="absolute text-center text-white text-[10px] bg-indigo-500 rounded-full h-[14px] w-[14px]  top-[-0.5rem] left-[50%]">0</span>
                                 </Link>
                             </div>
                             <div>
                                 <Link to="/cart" aria-label={`Giỏ hàng, ${cartCount} sản phẩm`} className="relative xl:block xs:hidden">
                                     <FontAwesomeIcon icon={faBagShopping} />
-                                    <span className="absolute text-center text-white text-[10px] bg-black rounded-full h-[14px] min-w-[14px] px-0.5 leading-[14px] top-[-0.5rem] left-[50%]">{cartCount > 99 ? "99+" : cartCount}</span>
+                                    <span className="absolute text-center text-white text-[10px] bg-indigo-500 rounded-full h-[14px] min-w-[14px] px-0.5 leading-[14px] top-[-0.5rem] left-[50%]">{cartCount > 99 ? "99+" : cartCount}</span>
                                 </Link>
                             </div>
                         </div>

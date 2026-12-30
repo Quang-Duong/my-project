@@ -5,7 +5,7 @@ import { register, authError } from "../../services/authService";
 import { validEmail, validPassword, validateProfile } from "../../utils/accountValidation";
 import Banner from "../common/Banner";
 
-const inputClass = "w-full h-14 border border-gray-300 mt-2 px-4 focus:outline-1 focus:border-red-500";
+const inputClass = "w-full h-14 border border-gray-300 mt-2 px-4 focus:outline-1 focus:border-indigo-500";
 
 const AuthForm = ({ creating = false }) => {
     const { signIn } = useAuth();
@@ -95,14 +95,14 @@ const AuthForm = ({ creating = false }) => {
                             <input name="confirmPassword" type="password" autoComplete="new-password" required className={inputClass} />
                         </label>
                     )}
-                    {error && <p role="alert" className="text-red-500">{error}</p>}
+                    {error && <p role="alert" className="text-red-600">{error}</p>}
                     <button type="submit" disabled={busy}
-                        className="w-full h-14 bg-black text-white uppercase font-bold hover:bg-red-500 transition disabled:opacity-60 cursor-pointer">
+                        className="w-full h-14 bg-indigo-500 text-white uppercase font-bold hover:bg-indigo-600 transition disabled:opacity-60 cursor-pointer">
                         {busy ? "Đang gửi…" : title}
                     </button>
                     <p className="text-center">
                         <Link to={creating ? "/login" : "/register"} state={{ returnTo: state?.returnTo }}
-                            className="hover:text-red-500 transition">
+                            className="hover:text-indigo-500 transition">
                             {creating ? "Đã có tài khoản? Đăng nhập" : "Chưa có tài khoản? Đăng ký"}
                         </Link>
                     </p>

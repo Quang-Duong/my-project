@@ -4,7 +4,7 @@ import { authError } from "../services/authService";
 import { validateProfile } from "../utils/accountValidation";
 import Banner from "../components/common/Banner";
 
-const inputClass = "w-full h-14 border border-gray-300 mt-2 px-4 focus:outline-1 focus:border-red-500 disabled:bg-gray-100";
+const inputClass = "w-full h-14 border border-gray-300 mt-2 px-4 focus:outline-1 focus:border-indigo-500 disabled:bg-gray-100";
 
 const Profile = () => {
   const { user, saveProfile } = useAuth();
@@ -52,10 +52,10 @@ const Profile = () => {
             <input type="tel" value={phone} onChange={(e) => setPhone(e.target.value)}
               autoComplete="tel" maxLength={16} disabled={busy} className={inputClass} />
           </label>
-          {error && <p role="alert" className="text-red-500">{error}</p>}
+          {error && <p role="alert" className="text-red-600">{error}</p>}
           {saved && <p role="status" className="text-green-600">Đã lưu hồ sơ.</p>}
           <button type="submit" disabled={busy}
-            className="w-full h-14 bg-black text-white uppercase font-bold hover:bg-red-500 transition disabled:opacity-60 cursor-pointer">
+            className="w-full h-14 bg-indigo-500 text-white uppercase font-bold hover:bg-indigo-600 transition disabled:opacity-60 cursor-pointer">
             {busy ? "Đang lưu…" : "Lưu hồ sơ"}
           </button>
         </form>

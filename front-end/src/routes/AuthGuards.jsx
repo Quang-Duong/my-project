@@ -28,7 +28,7 @@ const RequireAuth = ({ roles }) => {
           <p className="mb-6 text-gray-500">
             Tài khoản hiện tại chưa có quyền vào khu vực này.
           </p>
-          <Link to="/" className="px-8 py-3 bg-black text-white hover:bg-red-500 transition">
+          <Link to="/" className="px-8 py-3 bg-indigo-500 text-white hover:bg-indigo-600 transition">
             Về trang chủ
           </Link>
         </div>

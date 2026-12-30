@@ -25,7 +25,7 @@ const CartItem = ({ item, busy, mutate }) => {
             </div>
             <div>
                 <h2 className="text-lg font-semibold">
-                    <Link to={`/products/${item.product_id}`} className="hover:text-red-500 transition">
+                    <Link to={`/products/${item.product_id}`} className="hover:text-indigo-500 transition">
                         {item.name}
                     </Link>
                 </h2>
@@ -34,7 +34,7 @@ const CartItem = ({ item, busy, mutate }) => {
                 <p className="font-semibold">Thành tiền {priceText(item.total_price)}</p>
                 <p className="text-gray-500 text-sm">Tồn kho hiện tại {item.stock_quantity}</p>
                 {!item.available && (
-                    <p role="alert" className="mt-2 px-3 py-2 border-l-4 border-red-500 bg-red-50 text-red-600">
+                    <p role="alert" className="mt-2 px-3 py-2 border-l-4 border-red-600 bg-red-50 text-red-600">
                         {item.reason}
                     </p>
                 )}
@@ -44,15 +44,15 @@ const CartItem = ({ item, busy, mutate }) => {
                             Số lượng của {item.name}
                             <input inputMode="numeric" value={quantity}
                                 onChange={(event) => setQuantity(event.target.value)}
-                                className="block w-28 h-11 border border-gray-300 mt-1 px-3 focus:outline-1 focus:border-red-500" />
+                                className="block w-28 h-11 border border-gray-300 mt-1 px-3 focus:outline-1 focus:border-indigo-500" />
                         </label>
                         <button type="submit"
-                            className="px-6 h-11 bg-black text-white hover:bg-red-500 transition cursor-pointer disabled:cursor-not-allowed">
+                            className="px-6 h-11 bg-indigo-500 text-white hover:bg-indigo-600 transition cursor-pointer disabled:cursor-not-allowed">
                             Cập nhật
                         </button>
                         <button type="button"
                             onClick={() => mutate((token) => removeCartItem(item.id, token))}
-                            className="px-3 h-11 underline underline-offset-4 hover:text-red-500 cursor-pointer disabled:cursor-not-allowed">
+                            className="px-3 h-11 underline underline-offset-4 hover:text-indigo-500 cursor-pointer disabled:cursor-not-allowed">
                             Xóa
                         </button>
                     </fieldset>

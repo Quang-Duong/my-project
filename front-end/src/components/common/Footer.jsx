@@ -23,14 +23,14 @@ const Footer = () => {
                             </div>
                             <p className="mb-5">4517 Washington Ave. Manchester, Kentucky <br /> 39495 ashington Ave. Manchester,
                             </p>
-                            <div className="text-red-500 mb-5">
-                                <FontAwesomeIcon icon={faEnvelope} className="text-black text-2xl mr-2" />
+                            <div className="text-indigo-500 mb-5">
+                                <FontAwesomeIcon icon={faEnvelope} className="text-gray-800 text-2xl mr-2" />
                                 <a href="mailto:abc@gmail.com">
                                     abc@gmail.com
                                 </a>
                             </div>
-                            <div className="text-red-500">
-                                <FontAwesomeIcon icon={faPhone} className="text-black text-2xl mr-2" />
+                            <div className="text-indigo-500">
+                                <FontAwesomeIcon icon={faPhone} className="text-gray-800 text-2xl mr-2" />
                                 <a href="tel:+840911234567">(+84) 091-123-4567</a>
                             </div>
                         </div>
@@ -43,7 +43,7 @@ const Footer = () => {
                                             {
                                                 item.menu.map(m => (
                                                     <li className="mb-3" key={m}>
-                                                        <Link to={routes[m] ?? "#"} className="hover:text-red-500 transition duration-500 ease-in-out">{m}</Link>
+                                                        <Link to={routes[m] ?? "#"} className="hover:text-indigo-500 transition duration-500 ease-in-out">{m}</Link>
                                                     </li>
                                                 ))
                                             }
@@ -56,7 +56,7 @@ const Footer = () => {
                 </div>
                 <div className="container py-5 ">
                     <p className="text-center border-t pt-3 border-gray-300">
-                        © Được lập trình bởi <span className="text-red-500">Nguyễn Tiến Thịnh & Dương Minh Quang</span>
+                        © Được lập trình bởi <span className="text-indigo-500">Nguyễn Tiến Thịnh & Dương Minh Quang</span>
                     </p>
                 </div>
             </div>

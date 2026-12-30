@@ -100,7 +100,7 @@ const SearchInput = ({ initial, onNavigate }) => {
     return (
         <form ref={box} role="search" onSubmit={submit} onBlur={blur}
             className="relative mr-5">
-            <div className={`flex items-center bg-gray-100 relative border overflow-hidden rounded-full transition duration-500 ease-in-out ${focused ? "border-red-500" : "border-gray-300"}`}>
+            <div className={`flex items-center bg-gray-100 relative border overflow-hidden rounded-full transition duration-500 ease-in-out ${focused ? "border-indigo-500" : "border-gray-300"}`}>
                 <input type="text" role="combobox" value={text} maxLength={MAX_LENGTH}
                     aria-label="Tìm kiếm sản phẩm" aria-expanded={ready}
                     aria-controls={listId} aria-autocomplete="list"
@@ -114,7 +114,7 @@ const SearchInput = ({ initial, onNavigate }) => {
                 <button type="submit" aria-label="Tìm kiếm"
                     className="h-[60px] w-[50px] bg-transparent absolute right-0 cursor-pointer">
                     <FontAwesomeIcon icon={faSearch}
-                        className={`transition duration-500 ease-in-out ${!focused || "text-red-500 "}`} />
+                        className={`transition duration-500 ease-in-out ${!focused || "text-indigo-500 "}`} />
                 </button>
             </div>
 
@@ -137,7 +137,7 @@ const SearchInput = ({ initial, onNavigate }) => {
                                 </span>
                                 <span className="min-w-0">
                                     <span className="block truncate text-sm">{product.name}</span>
-                                    <span className="block text-sm text-red-500 tabular-nums">
+                                    <span className="block text-sm text-indigo-500 tabular-nums">
                                         {priceText(product.price)}
                                     </span>
                                 </span>

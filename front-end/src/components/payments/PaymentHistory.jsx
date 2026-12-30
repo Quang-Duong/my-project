@@ -16,7 +16,7 @@ const PaymentHistory = ({ data }) => (
             <div className="overflow-x-auto mt-3">
                 <table className="w-full min-w-[34rem] text-left border-collapse text-sm">
                     <thead>
-                        <tr className="border-b-2 border-black">
+                        <tr className="border-b-2 border-indigo-500">
                             <th className="py-2 pr-3">Mã giao dịch</th>
                             <th className="py-2 px-3">Số tiền</th>
                             <th className="py-2 px-3">Kết quả</th>

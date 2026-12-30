@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { readQuery } from "../../utils/discoveryQuery";
 
-const fieldClass = "w-full h-12 border border-gray-300 mt-1 px-3 bg-white focus:outline-1 focus:border-red-500 disabled:bg-gray-100";
+const fieldClass = "w-full h-12 border border-gray-300 mt-1 px-3 bg-white focus:outline-1 focus:border-indigo-500 disabled:bg-gray-100";
 
 const ProductFilters = ({ query, categories, apply, categoriesLoading }) => {
     const [message, setMessage] = useState("");
@@ -56,11 +56,11 @@ const ProductFilters = ({ query, categories, apply, categoriesLoading }) => {
             </label>
             <div className="sm:col-span-2 lg:col-span-5 flex flex-wrap items-center gap-4">
                 <button type="submit" disabled={categoriesLoading}
-                    className="px-10 h-12 bg-black text-white hover:bg-red-500 transition cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed">
+                    className="px-10 h-12 bg-indigo-500 text-white hover:bg-indigo-600 transition cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed">
                     Áp dụng
                 </button>
                 <button type="button" onClick={() => apply(new URLSearchParams())}
-                    className="underline underline-offset-4 hover:text-red-500 cursor-pointer">
+                    className="underline underline-offset-4 hover:text-indigo-500 cursor-pointer">
                     Xóa bộ lọc
                 </button>
                 {message && <p role="alert" className="text-red-600">{message}</p>}

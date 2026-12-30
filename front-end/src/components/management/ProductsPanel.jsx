@@ -81,7 +81,7 @@ const ProductsPanel = ({ catalog, loading, error, retry }) => {
                     <div className="overflow-x-auto mt-6">
                         <table className="w-full min-w-[46rem] text-left border-collapse">
                             <thead>
-                                <tr className="border-b-2 border-black text-sm">
+                                <tr className="border-b-2 border-indigo-500 text-sm">
                                     <th className="py-3 pr-3">Sản phẩm</th>
                                     <th className="py-3 px-3">Giá bán</th>
                                     <th className="py-3 px-3">Kho</th>
@@ -105,7 +105,7 @@ const ProductsPanel = ({ catalog, loading, error, retry }) => {
                                         </td>
                                         <td className="py-3 px-3 tabular-nums">{priceText(p.price)}</td>
                                         <td className="py-3 px-3 tabular-nums">
-                                            <span className={Number(p.stock_quantity) === 0 ? "text-red-500 font-medium" : ""}>
+                                            <span className={Number(p.stock_quantity) === 0 ? "text-red-600 font-medium" : ""}>
                                                 {p.stock_quantity}
                                             </span>
                                         </td>

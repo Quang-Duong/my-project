@@ -7,7 +7,7 @@ import { searchProducts, getCategories } from "../services/discoveryService";
 import { readQuery } from "../utils/discoveryQuery";
 import useRequest from "../hooks/useRequest";
 
-const pageButton = "px-6 h-11 border border-gray-300 hover:bg-black hover:text-white transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-white disabled:hover:text-black";
+const pageButton = "px-6 h-11 border border-gray-300 hover:bg-indigo-500 hover:text-white transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-white disabled:hover:text-black";
 
 const ProductResults = ({ query, apply }) => {
     const key = query.toString();
@@ -41,7 +41,7 @@ const ProductResults = ({ query, apply }) => {
                     <p>Không có sản phẩm ở trang này.</p>
                     {page > 1 && (
                         <button type="button" onClick={() => go(1)}
-                            className="mt-4 px-8 h-11 bg-black text-white hover:bg-red-500 transition cursor-pointer">
+                            className="mt-4 px-8 h-11 bg-indigo-500 text-white hover:bg-indigo-600 transition cursor-pointer">
                             Về trang đầu
                         </button>
                     )}
@@ -90,7 +90,7 @@ const ProductsPage = () => {
                     <section className="py-10 text-center">
                         <p role="alert" className="text-red-600">{message}</p>
                         <button type="button" onClick={() => setParams({})}
-                            className="mt-4 px-8 h-11 bg-black text-white hover:bg-red-500 transition cursor-pointer">
+                            className="mt-4 px-8 h-11 bg-indigo-500 text-white hover:bg-indigo-600 transition cursor-pointer">
                             Xóa bộ lọc
                         </button>
                     </section>

@@ -32,7 +32,7 @@ const OrdersPanel = () => {
                         <div className="overflow-x-auto">
                             <table className="w-full min-w-[46rem] text-left border-collapse">
                                 <thead>
-                                    <tr className="border-b-2 border-black text-sm">
+                                    <tr className="border-b-2 border-indigo-500 text-sm">
                                         <th className="py-3 pr-3">Đơn hàng</th>
                                         <th className="py-3 px-3">Người nhận</th>
                                         <th className="py-3 px-3">Tổng tiền</th>
